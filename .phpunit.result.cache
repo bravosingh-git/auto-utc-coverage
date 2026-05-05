@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"CalculatorTest::testAddReturnsSum":0.005,"CalculatorTest::testSubtractReturnsDifference":0,"CalculatorTest::testMultiplyReturnsProduct":0,"CalculatorTest::testDivideReturnsQuotient":0,"CalculatorTest::testDivideByZeroThrowsException":0.002,"CalculatorTest::testModuloReturnsRemainder":0,"CalculatorTest::testModuloByZeroThrowsException":0}}

@@ -1,0 +1,14 @@
+{
+    "name": "utc-coverage/calculator",
+    "description": "A simple calculator with unit tests",
+    "type": "project",
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "files": ["index.php"]
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit --configuration phpunit.xml"
+    }
+}
