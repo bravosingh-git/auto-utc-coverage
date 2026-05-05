@@ -1,4 +1,9 @@
 <?php
+/*
+ * This file is part of the Calculator package.
+ *
+ * Unit test case written for \index.php
+ */
 
 declare(strict_types=1);
 

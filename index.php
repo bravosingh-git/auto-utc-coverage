@@ -144,4 +144,3 @@ if (PHP_SAPI !== 'cli') {
 HTML;
 }
 
-// Test modification

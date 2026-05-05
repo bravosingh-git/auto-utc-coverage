@@ -1,2 +1,4 @@
 UTC coverage/
-vendor/vendor/
+vendor/
+.phpunit.result.cache
+
